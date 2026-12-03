@@ -1,0 +1,11 @@
+{
+	"port": 7712,
+	"tailscaleHost": "your-pc.your-tailnet.ts.net",
+	"phonePort": 9481,
+	"allowedLogins": ["you@example.com"],
+	"stt": {
+		"provider": "elevenlabs",
+		"model": "scribe_v2",
+		"language": ""
+	}
+}

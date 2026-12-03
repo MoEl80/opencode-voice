@@ -1,0 +1,12 @@
+{
+  "name": "opencode-voice",
+  "version": "1.0.0",
+  "description": "Mic button for the official OpenCode web UI (phone and PC): speak, and the words are typed into the prompt.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server/proxy.mjs",
+    "test": "node --test test/proxy.test.mjs test/stt.test.mjs"
+  }
+}
